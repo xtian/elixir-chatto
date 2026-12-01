@@ -16,11 +16,11 @@
     {
       # The Chatto release mix chatto.generate generates from; bump with the servers.
       lib.chatto = rec {
-        version = "0.6.0";
+        version = "0.6.1";
         src = fetchGit {
           url = "https://github.com/chattocorp/chatto.git";
           ref = "refs/tags/v${version}";
-          rev = "3d540752a4b6a904fc85e472c3c266191b585f4d";
+          rev = "61cae0f1b7851792f975dc27b652c35e9bc7285f";
         };
       };
 
